@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-07T17:28:33.995Z",
+  "updatedAt": "2026-12-07T17:28:38.908Z",
   "devices": {
     "DEV-3DE30AFEFF80": {
       "name": "user",
@@ -32,7 +32,7 @@
     "DEV-D09DCC2CB13B": {
       "name": "ADMIN50",
       "createdAt": "2026-11-21T18:37:10.439Z",
-      "expiryDate": "2026-11-28T18:37:10.439Z",
+      "expiryDate": "2026-12-14T17:28:38.904Z",
       "status": "active",
       "planDays": 7
     }
