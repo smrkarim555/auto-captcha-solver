@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-07T18:04:04.599Z",
+  "updatedAt": "2026-12-07T18:04:27.446Z",
   "devices": {
     "DEV-3DE30AFEFF80": {
       "name": "user",
@@ -26,7 +26,7 @@
       "name": "kalam3",
       "createdAt": "2026-11-07T17:15:20.774Z",
       "expiryDate": "2026-12-14T17:28:33.991Z",
-      "status": "active",
+      "status": "blocked",
       "planDays": 7
     },
     "DEV-D09DCC2CB13B": {
