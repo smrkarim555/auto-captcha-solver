@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-27T14:16:29.351Z",
+  "updatedAt": "2026-12-07T17:28:21.475Z",
   "devices": {
     "DEV-3DE30AFEFF80": {
       "name": "user",
@@ -11,9 +11,9 @@
     "DEV-715F0A818118": {
       "name": "kalam1",
       "createdAt": "2026-11-07T17:14:15.359Z",
-      "expiryDate": "2026-11-23T03:10:07.560Z",
+      "expiryDate": "2026-12-14T17:28:21.470Z",
       "status": "active",
-      "planDays": 1
+      "planDays": 7
     },
     "DEV-79A8D5CF9CB6": {
       "name": "kalam2",
