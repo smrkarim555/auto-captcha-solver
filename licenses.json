@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-09T06:41:19.373Z",
+  "updatedAt": "2026-12-09T06:56:15.156Z",
   "devices": {
     "DEV-3DE30AFEFF80": {
       "name": "user",
@@ -23,9 +23,9 @@
       "planDays": 7
     },
     "DEV-F93C6F5C68C2": {
-      "name": "BOSs",
-      "createdAt": "2026-12-07T18:05:21.689Z",
-      "expiryDate": "2027-01-06T18:05:21.689Z",
+      "name": "Moter1",
+      "createdAt": "2026-12-09T06:56:15.136Z",
+      "expiryDate": "2027-01-08T06:56:15.136Z",
       "status": "active",
       "planDays": 30
     },
